@@ -104,5 +104,3 @@ Software Quality Attributes
 •	Maintainability: The application has to be built in such a way so that it could be easily maintained. Also, it should be capable of including new requirements in any module of the system.
 •	Reliability: This application will be able to handle multiple orders at a time. When a particular user places an order, those corresponding information regarding the order needs to be updated to the server immediately so that other users don’t have to face any trouble.
 •	Portability: This application can be easily accessible via any operating system.
-
-
