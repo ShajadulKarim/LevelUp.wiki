@@ -45,3 +45,13 @@ Example:
 `// We don't want an infinite loop here. `
 `$done = true; `
 `}`
+### Use of Braces:
+In some languages, braces are used to delimit the bodies of conditional statements, control constructs, and blocks of scope. Programmers shall use either of the following bracing styles
+`for (int j = 0 ; j < max_iterations ; ++j)
+{
+/* Some work is done here. */
+}`
+the Kernighan and Ritchie style:
+`for ( int j = 0 ; j < max_iterations ; ++j ) {
+/* Some work is done here. */
+}`
