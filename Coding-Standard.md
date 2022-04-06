@@ -9,16 +9,16 @@ The most important consideration in naming a variable, constant is that totally 
 Naming Convention is any type. We discuss some of them which are easy to follow and every programmer is familiar with it.
 ### *Camel Casing:
 In this case, the programmer can declare their variable names with this camel style.
-Example: Normal style is (int usernumber),
-Camel Casing is (int UserNumber)
+Example: Normal style is `(int usernumber)`,
+Camel Casing is `(int UserNumber)`
 It is helpful because of its upper case word. Each word must have an upper case letter at the beginning. It also looks nice to see.
 ### *Naming Constants:
 In this convention constants and functions shall be nouns, with or without modifiers.
-Example: Line, InputLine, NumInputLines
+Example: `Line, InputLine, NumInputLines`
 Constants variable name should be Capitalized: MAX_LINES(its easy to understand that this is not changed)
 ### * Use of prefix of a data variable
 This naming convention is widely used in C and Visual Basic language. If used, prefixes can vary from language to language and across applications. A list of the prefixes should be defined as part of the project-specific standard.
-Example: char *apchFileSpec[10]. And that tells us a lot more about the variable than a simple name FileSpec.
+Example: `char *apchFileSpec[10]`. And that tells us a lot more about the variable than a simple name FileSpec.
 ## 2. Indentation:
 Proper and consistent indentation is important in producing easy-to-read and maintainable programs.
 *Emphasize the body of a control statement such as a loop or select statement
