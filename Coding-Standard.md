@@ -39,8 +39,7 @@ System.out.println ( “Year: “ + year ) ;
 ### Inline Comments:
 
 Inline comments explaining the functioning of the subroutine or key aspects of the algorithm shall be frequently used. It helps us to understand the line or understand the specific function works.
-
-    Example: while (!$done) 
+Example: while (!$done) 
    { 
       // We don't want an infinite loop here. 
       $done = true; 
