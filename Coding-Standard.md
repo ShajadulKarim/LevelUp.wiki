@@ -55,3 +55,16 @@ the Kernighan and Ritchie style:
 `for ( int j = 0 ; j < max_iterations ; ++j ) {
 /* Some work is done here. */
 }`
+### Spacing:
+The proper use of spaces within a line of code can enhance readability. Good rules of thumb are as follows:
+• A keyword followed by a parenthesis should be separated by a space.
+• A blank space should appear after each comma in an argument list.
+• All binary operators except “.” should be separated from their operands by spaces. Blank spaces should never separate unary operators such as unary minus, increment (“++”), and decrement (“—“) from their operands.
+• Casts should be made followed by a blank space.
+### Example:
+Bad:
+`cost=price+(price*sales_tax);`
+`fprintf(stdout ,“The total cost is %5.2f\n”,cost);`
+Better:
+`cost = price + ( price * sales_tax );`
+`fprintf (stdout, “The total cost is %5.2f\n”, cost) ;`
