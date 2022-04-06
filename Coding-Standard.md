@@ -39,4 +39,4 @@ System.out.println ( “Year: “ + year ) ;
 ### Inline Comments:
 
 Inline comments explaining the functioning of the subroutine or key aspects of the algorithm shall be frequently used. It helps us to understand the line or understand the specific function works.
-![Example]([URL=https://imgbox.com/wEyKuLTT][IMG]https://thumbs2.imgbox.com/48/c4/wEyKuLTT_t.png[/IMG][/URL])
+[EXAMPLE](https://imgbox.com/wEyKuLTT)
