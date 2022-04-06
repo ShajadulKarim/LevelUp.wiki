@@ -20,3 +20,26 @@ Constants variable name should be Capitalized: MAX_LINES(its easy to understand 
 This naming convention is widely used in C and Visual Basic language. If used, prefixes can vary from language to language and across applications. A list of the prefixes should be defined as part of the project-specific standard.
 Example: char *apchFileSpec[10]. And that tells us a lot more about the variable than a simple name FileSpec.
 ## 2. Indentation:
+Proper and consistent indentation is important in producing easy-to-read and maintainable programs.
+*Emphasize the body of a control statement such as a loop or select statement
+*The body of a conditional statement
+*new scope block
+A minimum of 3 spaces shall be used to indent. Generally, indenting by three or four spaces is considered to be adequate. Once the programmer chooses the number of spaces to indent by, then it is important that this indentation amount be consistently applied throughout the program. Tabs shall not be used for indentation purposes.
+Example:
+for ( int i = 0 ; i < number_of_employees ; ++i )
+{
+total_wages += employee [ i ] . wages ;
+}
+{
+System.out.println ( “VIN: “ + vin ) ;
+System.out.println ( “Make: “ + make ) ;
+System.out.println ( “Model: “ + model ) ;
+System.out.println ( “Year: “ + year ) ;
+}
+### Inline Comments:
+Inline comments explaining the functioning of the subroutine or key aspects of the algorithm shall be frequently used. Its help us to understand the line or understand the specific function works.
+Example: while (!$done) 
+{ 
+      // We don't want an infinite loop here. 
+      $done = true; 
+}
