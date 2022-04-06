@@ -19,4 +19,4 @@ Constants variable name should be Capitalized: MAX_LINES(its easy to understand 
 ### * Use of prefix of a data variable
 This naming convention is widely used in C and Visual Basic language. If used, prefixes can vary from language to language and across applications. A list of the prefixes should be defined as part of the project-specific standard.
 Example: char *apchFileSpec[10]. And that tells us a lot more about the variable than a simple name FileSpec.
-## # 2. Indentation:
+## 2. Indentation:
