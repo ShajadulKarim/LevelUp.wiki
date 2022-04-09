@@ -7,14 +7,14 @@ This E-commerce website will build up as our project proposal. Here we will prov
 
 ### 1.2 Intended Audience
 Intended audience can be defined by the following two things.
-1.	Intended customers.
-2.	Intended products.
+1. Intended customers.
+1. Intended products.
 Intended customers: Initially, in our country the main target group was tech-savvy young generation but because of this pandemic the target group changed dramatically. Nowadays people from all socioeconomic condition are becoming dependent on ecommerce. The following demographics are
-•	Students
-•	Senior citizens
-•	Homemakers
-•	Service holders
-•	Businessman
+* 	Students
+* 	Senior citizens
+* 	Homemakers
+* 	Service holders
+* 	Businessman
 
 Intended Products: All kinds of products will be available on this site.
 •	Groceries: Fruits, Vegetable, Meat, Rice, Flour etc.
