@@ -17,7 +17,7 @@ Intended customers: Initially, in our country the main target group was tech-sav
 * 	Businessman
 
 Intended Products: All kinds of products will be available on this site.
-*       Groceries: Fruits, Vegetable, Meat, Rice, Flour etc.
+*         Groceries: Fruits, Vegetable, Meat, Rice, Flour etc.
 * 	Medicines: Syrup, insulin, paracetamol, tablets, syringe etc.
 * 	Electronics: Fridge, TV, AC, Washing matching, headphone, mouse, keyboard, laptop.
 * 	FMCG products: Shampoo, oil, soap, hair color, facewash, body wash etc.
