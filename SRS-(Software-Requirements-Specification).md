@@ -17,12 +17,12 @@ Intended customers: Initially, in our country the main target group was tech-sav
 * 	Businessman
 
 Intended Products: All kinds of products will be available on this site.
-•	Groceries: Fruits, Vegetable, Meat, Rice, Flour etc.
-•	Medicines: Syrup, insulin, paracetamol, tablets, syringe etc.
-•	Electronics: Fridge, TV, AC, Washing matching, headphone, mouse, keyboard, laptop.
-•	FMCG products: Shampoo, oil, soap, hair color, facewash, body wash etc.
-•	Hygiene products: Handwash, sanitizer, hand cream, diaper, sanitary napkin.
-•	Clothes: Saree, salwar kameez, palazzo, t-shirt, pants, polo shirt etc.
+*       Groceries: Fruits, Vegetable, Meat, Rice, Flour etc.
+* 	Medicines: Syrup, insulin, paracetamol, tablets, syringe etc.
+* 	Electronics: Fridge, TV, AC, Washing matching, headphone, mouse, keyboard, laptop.
+* 	FMCG products: Shampoo, oil, soap, hair color, facewash, body wash etc.
+* 	Hygiene products: Handwash, sanitizer, hand cream, diaper, sanitary napkin.
+* 	Clothes: Saree, salwar kameez, palazzo, t-shirt, pants, polo shirt etc.
 We will also try to do advertising to cover the server cost of our website but will try do it in as minimalistic way as possible. Our main goal is to provide the visitors of our site a pleasant experience.
 
 ### 1.3 Intended Use
