@@ -90,12 +90,12 @@ This section provides requirement overview of the system. Various functional mod
 
 ### 3.2 Non-Functional Requirements
 Performance Requirements
-•	The system has to be able to handle maximum possible quick response and fast
-•	Update of orders and records. To maintain a smooth user experience the server
-•	have to be working 24x7 so that any user can access the system.
-Safety Requirements
-•	This whole application and the corresponding database is password protected so any update of new product entries is strictly handled by admin himself and the users
-•	can only place an order by logging to the system.
+* •	The system has to be able to handle maximum possible quick response and fast
+* •	Update of orders and records. To maintain a smooth user experience the server
+* •	have to be working 24x7 so that any user can access the system.
+* Safety Requirements
+* •	This whole application and the corresponding database is password protected so any update of new product entries is strictly handled by admin himself and the users
+* •	can only place an order by logging to the system.
 
 Security
 •	The system is password protected which will prevent any kind of data breach. No one should be able to access the data in the database without proper authentication.
