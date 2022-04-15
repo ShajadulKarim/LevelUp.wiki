@@ -1,2 +1,1 @@
-## Sphinx:
- Write Here
+Write Here
