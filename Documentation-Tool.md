@@ -6,7 +6,7 @@ In our project, we will use Sphinx as the Documentation Generator Tool
 Sphinx is used for creating documentation.We will be following the YouTube Video to generate documentation for our Python source codes.
 Sample procedure from source code
 
-``accounts.models module
+accounts.models module
 ----------------------
 
 .. automodule:: accounts.models
@@ -37,4 +37,4 @@ Module contents
 .. automodule:: accounts
     :members:
     :undoc-members:
-    :show-inheritance:``
+    :show-inheritance:
