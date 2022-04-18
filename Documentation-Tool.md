@@ -1,6 +1,5 @@
 # Sphinx:
 In our project, we will use Sphinx as the Documentation Generator Tool
-
 ## Installation Process
 [Procedure](https://www.sphinx-doc.org/en/master/)
 
