@@ -4,4 +4,4 @@ The Project worked started around 23rd March and Everyone was able to use git, G
 
 ### Decisions
 
-The decision about the programming language for back end has been set to java and the front end framework vuejs that the team will use in the project.
+The decision about the programming language has been set to python and the Django for framework that the team will use in the project.
