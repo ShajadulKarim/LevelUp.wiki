@@ -5,63 +5,27 @@ In our project, we will use Sphinx as the Documentation Generator Tool
 
 Sphinx is used for creating documentation.We will be following the YouTube Video to generate documentation for our Python source codes.
 Sample procedure from source code
-`search package
-==============
 
-Subpackages
------------
+``accounts.models module
+----------------------
 
-.. toctree::
-
-    search.migrations
-
-Submodules
-----------
-
-search.admin module
--------------------
-
-.. automodule:: search.admin
+.. automodule:: accounts.models
     :members:
     :undoc-members:
     :show-inheritance:
 
-search.apps module
-------------------
+accounts.tests module
+---------------------
 
-.. automodule:: search.apps
+.. automodule:: accounts.tests
     :members:
     :undoc-members:
     :show-inheritance:
 
-search.models module
---------------------
+accounts.views module
+---------------------
 
-.. automodule:: search.models
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-search.tests module
--------------------
-
-.. automodule:: search.tests
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-search.urls module
-------------------
-
-.. automodule:: search.urls
-    :members:
-    :undoc-members:
-    :show-inheritance:
-
-search.views module
--------------------
-
-.. automodule:: search.views
+.. automodule:: accounts.views
     :members:
     :undoc-members:
     :show-inheritance:
@@ -70,7 +34,7 @@ search.views module
 Module contents
 ---------------
 
-.. automodule:: search
+.. automodule:: accounts
     :members:
     :undoc-members:
-    :show-inheritance:`
+    :show-inheritance:``
