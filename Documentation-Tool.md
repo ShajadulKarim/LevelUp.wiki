@@ -7,7 +7,6 @@ Sphinx is used for creating documentation.We will be following the YouTube Video
 Sample procedure from source code
 
 accounts.models module
-----------------------
 
 .. automodule:: accounts.models
     :members:
@@ -15,7 +14,7 @@ accounts.models module
     :show-inheritance:
 
 accounts.tests module
----------------------
+
 
 .. automodule:: accounts.tests
     :members:
@@ -23,7 +22,7 @@ accounts.tests module
     :show-inheritance:
 
 accounts.views module
----------------------
+
 
 .. automodule:: accounts.views
     :members:
@@ -32,7 +31,7 @@ accounts.views module
 
 
 Module contents
----------------
+
 
 .. automodule:: accounts
     :members:
